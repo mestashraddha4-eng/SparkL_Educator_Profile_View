@@ -7,7 +7,7 @@ Contents
 - data/educators.json: separate fictional educator-monitoring sample collection for layout testing only.
 
 Educator monitoring addition
-- A separate “Educator monitoring” tab provides a selectable educator list and an individual profile/detail view. Selecting an educator opens their five requested monitoring fields: educator attendance, language proficiency, teaching creativity, quality of documentation, and achievement of learning targets.
+- A separate “Educator monitoring” tab provides a selectable educator list and an individual pr.ofile/detail view. Selecting an educator opens their five requested monitoring fields: educator attendance, language proficiency, teaching creativity, quality of documentation, and achievement of learning targets.
 - Three clearly labelled fictional educator records are included. Each profile field is individually marked “SIMULATED VALUE”. All values are illustrative UI examples, not SparkL results or real personal data.
 - The educator collection is separate from the existing student data and does not alter student records.
 
